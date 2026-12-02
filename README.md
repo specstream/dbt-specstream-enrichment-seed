@@ -28,12 +28,12 @@ dbt build --profiles-dir .
 ## Full rows, with a key
 
 ```bash
-export SPECSTREAM_API_KEY=...              # https://specstream.ai/workspace, $2 of credit with no card
+export SPECSTREAM_API_KEY=...              # https://specstream.ai/workspace
 python ingest.py                           # prices the new rows waiting in each list, writes nothing
 python ingest.py --max-cents 500 --since 2026-11-01    # up to $5 of rows in all, then dbt build
 ```
 
-A row costs 5 cents the first time your account takes it, and a row it already had comes again free, so a weekly `python ingest.py --max-cents ...` pays only for new rows. `--max-cents` is one budget shared by all five lists, in the order above. Contact columns such as Phone and Email are blank in samples and filled where the source publishes them in paid rows. A list bought whole, as CSV or Excel, is on its page in the [data catalog](https://specstream.ai/data); the [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter) includes 5,000 ready list rows a month.
+Rows are paid from purchased credit (the free sign up credit covers searches and page reads). A row costs 5 cents the first time your account takes it, and a row it already had comes again free, so a weekly `python ingest.py --max-cents ...` pays only for new rows. `--max-cents` is one budget shared by all five lists, in the order above. Contact columns such as Phone and Email are blank in samples and filled where the source publishes them in paid rows. A list bought whole, as CSV or Excel, is on its page in the [data catalog](https://specstream.ai/data); the [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter) includes 5,000 ready list rows a month.
 
 To receive these lists as a weekly file instead, the [SEC Form D feed](https://specstream.ai/sec-form-d-feed), [FDA monitor](https://specstream.ai/fda-monitor), [tenders monitor](https://specstream.ai/tenders-monitor) and [new trucking carriers monitor](https://specstream.ai/carriers-monitor) send CSV and JSON by email every week, from $199/mo.
 
