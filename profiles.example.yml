@@ -1,0 +1,16 @@
+# Copy to ~/.dbt/profiles.yml, or run dbt with --profiles-dir . after renaming it profiles.yml.
+specstream_enrichment:
+  target: duckdb
+  outputs:
+    duckdb:
+      type: duckdb
+      path: specstream.duckdb
+    postgres:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: "{{ env_var('PGUSER') }}"
+      password: "{{ env_var('PGPASSWORD') }}"
+      dbname: warehouse
+      schema: specstream
+      threads: 4

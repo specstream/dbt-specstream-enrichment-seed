@@ -1,0 +1,5 @@
+row_id,row_date,tender,buyer,country,estimated_value,deadline,cpv_code,cpv_name,sector,published,notice_source,notice_id,source
+eu_t000000000000,2026-12-02,Straßenbau,Example Buyer 1,Germany,,2027-01-26,45233110,Motorway construction works,Construction work,2026-12-02,TED,ted-838855-2026,https://example.com/specstream_eu_tenders/0
+eu_t000000000001,2026-12-02,Marché de Prestations de maintenance préventive et corrective des équipements de péage installés sur les parkings publics des sites Estaing et Gabriel Montpied,Example Buyer 2,France,,2027-01-08,50316000,Maintenance and repair of ticket-issuing machinery,Repair and maintenance services,2026-12-02,TED,ted-836190-2026,https://example.com/specstream_eu_tenders/1
+eu_t000000000002,2026-12-02,Mietservice Flachwäsche und Berufsbekleidung,Example Buyer 3,Switzerland,,2027-01-13,98310000,Washing and dry-cleaning services,"Other community, social and personal services",2026-12-02,TED,ted-835356-2026,https://example.com/specstream_eu_tenders/2
+eu_tblank00000,,,,,,,,,,,,,

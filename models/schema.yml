@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: stg_expiring_contracts
+    description: Federal contracts expiring in the next 90 days (USAspending), one row per award.
+    columns:
+      - name: row_id
+        tests: [unique, not_null]
+  - name: stg_form_d
+    description: SEC Form D private placement filings.
+    columns:
+      - name: row_id
+        tests: [unique, not_null]
+  - name: stg_fda_510k
+    description: FDA 510(k) and PMA device clearances and approvals.
+    columns:
+      - name: row_id
+        tests: [unique, not_null]
+  - name: stg_eu_tenders
+    description: Open public tenders in Europe and the UK (TED, Find a Tender, Contracts Finder).
+    columns:
+      - name: row_id
+        tests: [unique, not_null]
+  - name: stg_fmcsa_new_carriers
+    description: Trucking companies FMCSA newly registers (new USDOT numbers in the last 30 days).
+    columns:
+      - name: row_id
+        tests: [unique, not_null]
+  - name: govcon_recompetes
+    columns:
+      - name: award_id
+        tests: [not_null]
+  - name: new_carriers_by_state
+    columns:
+      - name: new_carriers
+        tests: [not_null]

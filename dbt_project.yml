@@ -1,0 +1,20 @@
+name: specstream_enrichment
+version: "1.0.0"
+config-version: 2
+profile: specstream_enrichment
+
+seed-paths: ["seeds"]
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+seeds:
+  specstream_enrichment:
+    +quote_columns: false
+    +full_refresh: true
+
+models:
+  specstream_enrichment:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

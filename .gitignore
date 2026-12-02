@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+node_modules/
+dist/
+target/
+logs/
+dbt_packages/
+*.duckdb
+profiles.yml
+seeds/specstream_*.csv

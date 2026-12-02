@@ -1,0 +1,5 @@
+row_id,row_date,legal_name,dba_name,usdot_number,docket_number,street,city,state,zip,phone,email,power_units,drivers,cargo_carried,operation,added_by_fmcsa,inspections_24_months,vehicle_out_of_service_orders_24_months,driver_out_of_service_orders_24_months,crashes_24_months,source
+fmcs000000000000,2026-11-17,Example Legal Name 1,Example Dba Name 1,4936071,,,Wesley Chapel,FL,33543,,,2,2,,"Intrastate (non hazardous materials); private property, private passenger (business), private passenger (non business)",2026-11-17,0,0,0,0,https://example.com/specstream_fmcsa_new_carriers/0
+fmcs000000000001,2026-11-17,Example Legal Name 2,,8348709,,,Glasgow,KY,42141,,,2,2,"Grain, feed and hay; Farm supplies; Rock,Dirt",Intrastate (non hazardous materials); private property,2026-11-17,0,0,0,0,https://example.com/specstream_fmcsa_new_carriers/1
+fmcs000000000002,2026-11-17,Example Legal Name 3,,8615556,,,Longmont,CO,80501,,,2,2,,Intrastate (non hazardous materials); for hire,2026-11-17,0,0,0,0,https://example.com/specstream_fmcsa_new_carriers/2
+fmcsblank00000,,,,,,,,,,,,,,,,,,,,,
